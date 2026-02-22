@@ -1,0 +1,13 @@
+:root {
+  --primary: #18837E;        
+  --accent: #DB3069;         
+  --sidebar: #004975;        
+  --soft-purple: #9882AC;    
+  --background: #F2F2F2;     
+
+  --text-dark: #1f2937;
+  --text-light: #ffffff;
+
+  --sidebar-width: 240px;
+  --font-family: 'Segoe UI', sans-serif;
+}
